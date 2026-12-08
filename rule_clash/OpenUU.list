@@ -1,1 +1,13 @@
-
+# OpenUU Direct Rules (Clash / Mihomo / Surge)
+- PROCESS-NAME,OpenUU,DIRECT
+- PROCESS-NAME,OpenUUApp,DIRECT
+- PROCESS-NAME,OpenUUProxy,DIRECT
+- PROCESS-NAME,OpenUU.exe,DIRECT
+- DOMAIN-SUFFIX,1kb.ren,DIRECT
+- DOMAIN-SUFFIX,iroh.link,DIRECT
+- DOMAIN,openuu.mgtouzi.com,DIRECT
+- DOMAIN,relay.mgtouzi.com,DIRECT
+- DOMAIN,stun.miwifi.com,DIRECT
+- DOMAIN,stun.qq.com,DIRECT
+- DOMAIN,stun.chat.bilibili.com,DIRECT
+- DOMAIN,stun.cloudflare.com,DIRECT
